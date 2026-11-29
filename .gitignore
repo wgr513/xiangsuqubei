@@ -1,0 +1,6 @@
+settings.json
+_out.txt
+_err.txt
+__pycache__/
+*.pyc
+导出/

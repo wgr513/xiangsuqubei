@@ -1,0 +1,4 @@
+# 这些文件带 UTF-8 BOM / 特定换行，禁止 git 做 EOL 转换，否则 PowerShell 5.1 会按 GBK 解码中文
+*.ps1 -text
+*.vbs -text
+*.txt -text
